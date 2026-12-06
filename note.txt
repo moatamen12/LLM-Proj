@@ -1,0 +1,1 @@
+the doman that is used is the arabic language and the data set is Arabic Wikipedia API AT A 30MB
